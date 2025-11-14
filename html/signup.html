@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <link rel="stylesheet" href="../css/all.min.css">
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    
+
+
+       <div class=" w-100 mt-5">
+        <div class="w-50 h-50  m-auto p-3 shadow-lg ">
+            <h1 class="text-center mb-4 text-info">Smart Login System</h1>
+            <div class="mb-3">
+                <input oninput="isValidAccountInfo(accountInputRegex.accountName,this)" type="text" class="bg-transparent form-control my-3" id="nameInput" placeholder="enter your name">
+                <input oninput="isValidAccountInfo(accountInputRegex.accountEmail,this)" type="email" class="bg-transparent form-control my-3" id="emailInput" placeholder="enter your email">
+                <input oninput="isValidAccountInfo(accountInputRegex.accountPassword,this)" type="password" class="bg-transparent form-control mb-3" id="passwordInput" placeholder="enter your password">
+                <p class="text-danger text-center pb-3 d-none ">All inputs is required</p>
+                <p id="confirmMsg" class="text-success text-center pb-3 d-none ">Success</p>
+                <p id="confirmMsgAccount" class="text-danger text-center pb-3 d-none ">This account already exists. Try another account.</p>
+                <button id="signUp" class="bg-transparent form-control border border-info">sign up</button>
+            </div>
+            <p class="text-white text-center mt-3">Don’t have an account? <a class="text-decoration-none text-white" href="../index.html" id="signupBtn">login</a></p>
+            
+        </div>
+
+    </div>
+
+
+
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
